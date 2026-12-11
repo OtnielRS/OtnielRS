@@ -1,16 +1,60 @@
-## Hi there 👋
+# Otniel Rahadiyan Sumantri
 
-<!--
-**OtnielRS/OtnielRS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Full-stack Developer · Jakarta, Indonesia
 
-Here are some ideas to get you started:
+Building web and mobile apps, with a particular interest in backend systems, APIs, and useful AI features.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[About](#about) · [Tech Stack](#tech-stack) · [Featured Projects](#featured-projects) · [Contact](#contact)
+
+## About
+
+I'm a junior full-stack developer working with JavaScript and TypeScript. I enjoy taking a feature from its data model and API through to the interface, especially when the problem calls for careful validation or real-time updates.
+
+- **Backend:** REST and GraphQL APIs, authentication, real-time features, and input validation
+- **AI:** Gemini API integrations with structured output validation and fallback handling
+- **Teamwork:** Built projects in small teams using Agile practices, pair programming, and code review
+- **Previously:** Supported 400+ seller accounts at Shopee and worked in procurement before moving into software development
+- **Education:** Full Stack JavaScript program at Hacktiv8; bachelor's degree in International Relations from UPN Veteran Jakarta
+- **Open to:** Junior Full-stack Developer and Backend Developer roles
+
+## Tech Stack
+
+**Languages**
+
+![JavaScript](https://raster.shields.io/badge/JavaScript-F7DF1E.png?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://raster.shields.io/badge/TypeScript-3178C6.png?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://raster.shields.io/badge/HTML5-E34F26.png?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://raster.shields.io/badge/CSS3-1572B6.png?style=for-the-badge&logo=css3&logoColor=white)
+
+**Frontend & mobile**
+
+![React](https://raster.shields.io/badge/React-20232A.png?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://raster.shields.io/badge/Next.js-000000.png?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React Native](https://raster.shields.io/badge/React_Native-20232A.png?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://raster.shields.io/badge/Expo-000020.png?style=for-the-badge&logo=expo&logoColor=white) ![Redux](https://raster.shields.io/badge/Redux-764ABC.png?style=for-the-badge&logo=redux&logoColor=white) ![Tailwind CSS](https://raster.shields.io/badge/Tailwind_CSS-06B6D4.png?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Backend & APIs**
+
+![Node.js](https://raster.shields.io/badge/Node.js-339933.png?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://raster.shields.io/badge/Express-000000.png?style=for-the-badge&logo=express&logoColor=white) ![GraphQL](https://raster.shields.io/badge/GraphQL-E10098.png?style=for-the-badge&logo=graphql&logoColor=white) ![Socket.IO](https://raster.shields.io/badge/Socket.IO-010101.png?style=for-the-badge&logo=socketdotio&logoColor=white) ![Apollo](https://raster.shields.io/badge/Apollo_GraphQL-311C87.png?style=for-the-badge&logo=apollographql&logoColor=white) ![Zod](https://raster.shields.io/badge/Zod-3E67B1.png?style=for-the-badge&logo=zod&logoColor=white)
+
+**Data & testing**
+
+![PostgreSQL](https://raster.shields.io/badge/PostgreSQL-4169E1.png?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://raster.shields.io/badge/MongoDB-47A248.png?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://raster.shields.io/badge/Supabase-3FCF8E.png?style=for-the-badge&logo=supabase&logoColor=white) ![Jest](https://raster.shields.io/badge/Jest-C21325.png?style=for-the-badge&logo=jest&logoColor=white) ![Vitest](https://raster.shields.io/badge/Vitest-6E9F18.png?style=for-the-badge&logo=vitest&logoColor=white) ![Postman](https://raster.shields.io/badge/Postman-FF6C37.png?style=for-the-badge&logo=postman&logoColor=white)
+
+**Tools & AI**
+
+![Google Gemini](https://raster.shields.io/badge/Google_Gemini-8E75B2.png?style=for-the-badge&logo=googlegemini&logoColor=white) ![Git](https://raster.shields.io/badge/Git-F05032.png?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://raster.shields.io/badge/GitHub-181717.png?style=for-the-badge&logo=github&logoColor=white) ![Vite](https://raster.shields.io/badge/Vite-646CFF.png?style=for-the-badge&logo=vite&logoColor=white) ![Vercel](https://raster.shields.io/badge/Vercel-000000.png?style=for-the-badge&logo=vercel&logoColor=white)
+
+Also used: JWT authentication, bcrypt, Sequelize, Supertest, and Apollo Client.
+
+## Featured Projects
+
+| [Bastionfall](https://bastionfall.alicemorgan.my.id) · Backend developer | [Hacktiv Chess Ultimate](https://app1.alicemorgan.my.id/) · Backend developer |
+| --- | --- |
+| A fantasy city-defense game built with a team of three. I developed the TypeScript game engine and connected Gemini-generated events to the game, with Zod validation and fallback handling when generation fails. | A multiplayer chess app built with a team of three. I worked on matchmaking, real-time game updates, server-side move validation, and reconnecting players to an active game. |
+| **Stack:** TypeScript, Next.js, Gemini API, Zod, Vitest | **Stack:** Node.js, Socket.io, PostgreSQL, Supabase, JWT |
+
+| [Tempat Gosip](https://shorturl.at/CjctA) · Full-stack developer | [Alice Store](https://alice-store.alicemorgan.my.id) · Full-stack developer |
+| --- | --- |
+| A mobile social app for posts, likes, comments, and following. I built features across the React Native app and GraphQL API, including device session handling. | A laptop catalog with category browsing and product details. I built the catalog experience and MongoDB persistence, plus authentication with JWT and password hashing. |
+| **Stack:** React Native, Expo, Node.js, GraphQL, MongoDB | **Stack:** Next.js, React, MongoDB, JWT, bcryptjs, Zod |
+
+## Contact
+
+I'm happy to talk about junior full-stack or backend opportunities, and about the projects above.
+
+[Email](mailto:otnielrahadiyan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/otnielrahadiyan) · [Portfolio](https://portofolio.alicemorgan.my.id) · [GitHub](https://github.com/OtnielRS)
