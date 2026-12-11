@@ -1,6 +1,6 @@
-# Otniel Rahadiyan Sumantri
-
-Junior Full-stack Developer · Jakarta, Indonesia
+<div align="center">
+  <img src="./assets/space-header.gif" alt="Otniel Rahadiyan Sumantri - Junior Full-stack Developer · Jakarta, Indonesia" width="100%" />
+</div>
 
 Building web and mobile apps, with a particular interest in backend systems, APIs, and useful AI features.
 
