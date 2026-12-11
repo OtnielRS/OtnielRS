@@ -101,7 +101,11 @@ I'm a junior full-stack developer based in Jakarta who enjoys building web and m
 ## GitHub Analytics
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=OtnielRS&show_icons=true&include_all_commits=true&border_color=f97316&title_color=f9a857&icon_color=4ade80&text_color=e2e8f0&bg_color=0d1117" alt="OtnielRS GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=OtnielRS&show_icons=true&hide_rank=true&include_all_commits=true&border_color=f97316&title_color=f9a857&icon_color=4ade80&text_color=e2e8f0&bg_color=0d1117" alt="OtnielRS GitHub Stats" />
+  <br /><br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OtnielRS&theme=github_dark" alt="OtnielRS GitHub Profile Summary" />
+  <br /><br />
+  <img src="https://streak-stats.demolab.com?user=OtnielRS&theme=vue-dark&hide_border=true" alt="OtnielRS GitHub Streak" />
 </div>
 
 ## Contact
