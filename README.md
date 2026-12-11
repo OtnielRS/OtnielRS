@@ -1,10 +1,18 @@
 <div align="center">
   <img src="./assets/space-header.gif" alt="Otniel Rahadiyan Sumantri - Junior Full-stack Developer · Jakarta, Indonesia" width="100%" />
+
+  <p><strong>Building web and mobile apps, with a particular interest in backend systems, APIs, and useful AI features.</strong></p>
+
+  <p>
+    <a href="https://portofolio.alicemorgan.my.id/"><img src="https://raster.shields.io/badge/Portfolio-0F172A.png?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/otnielrahadiyan"><img src="https://raster.shields.io/badge/LinkedIn-0A66C2.png?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://github.com/OtnielRS"><img src="https://raster.shields.io/badge/GitHub-181717.png?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  </p>
+
+  <p>
+    <a href="#about">About</a> · <a href="#tech-stack">Tech Stack</a> · <a href="#featured-projects">Featured Projects</a> · <a href="#contact">Contact</a>
+  </p>
 </div>
-
-Building web and mobile apps, with a particular interest in backend systems, APIs, and useful AI features.
-
-[About](#about) · [Tech Stack](#tech-stack) · [Featured Projects](#featured-projects) · [Contact](#contact)
 
 ## About
 
