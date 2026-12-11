@@ -99,7 +99,7 @@ I'm a junior full-stack developer based in Jakarta who enjoys building web and m
 ## GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=OtnielRS&show_icons=true&include_all_commits=true&border_color=f97316&title_color=f9a857&icon_color=4ade80&text_color=e2e8f0&bg_color=0d1117" alt="OtnielRS GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=OtnielRS&show_icons=true&include_all_commits=true&border_color=f97316&title_color=f9a857&icon_color=4ade80&text_color=e2e8f0&bg_color=0d1117" alt="OtnielRS GitHub Stats" />
   <br /><br />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OtnielRS&theme=github_dark" alt="OtnielRS GitHub Profile Summary" />
   <br /><br />
@@ -108,6 +108,15 @@ I'm a junior full-stack developer based in Jakarta who enjoys building web and m
 
 ## Contact
 
-I'm happy to talk about junior full-stack or backend opportunities, and about the projects above.
+<div align="center">
+  <p><strong>I'm open to Junior Full-stack Developer and Backend Developer opportunities — feel free to reach out or chat about any of the projects above!</strong></p>
 
-[Email](mailto:otnielrahadiyan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/otnielrahadiyan) · [Portfolio](https://portofolio.alicemorgan.my.id) · [GitHub](https://github.com/OtnielRS)
+  <p>
+    <a href="mailto:otnielrahadiyan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://www.linkedin.com/in/otnielrahadiyan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://portofolio.alicemorgan.my.id/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://github.com/OtnielRS"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  </p>
+
+  <sub>Jakarta, Indonesia · otnielrahadiyan@gmail.com</sub>
+</div>
