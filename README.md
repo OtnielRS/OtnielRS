@@ -16,14 +16,13 @@
 
 ## About
 
-I'm a junior full-stack developer working with JavaScript and TypeScript. I enjoy taking a feature from its data model and API through to the interface, especially when the problem calls for careful validation or real-time updates.
+I'm a junior full-stack developer based in Jakarta who enjoys building web and mobile apps with JavaScript, TypeScript, React, Next.js, and Node.js.
 
-- **Backend:** REST and GraphQL APIs, authentication, real-time features, and input validation
-- **AI:** Gemini API integrations with structured output validation and fallback handling
-- **Teamwork:** Built projects in small teams using Agile practices, pair programming, and code review
-- **Previously:** Supported 400+ seller accounts at Shopee and worked in procurement before moving into software development
-- **Education:** Full Stack JavaScript program at Hacktiv8; bachelor's degree in International Relations from UPN Veteran Jakarta
-- **Open to:** Junior Full-stack Developer and Backend Developer roles
+- **What I build:** End-to-end features from data models and REST/GraphQL APIs to clean interfaces, with JWT authentication and Zod schema validation.
+- **Real-time & AI:** Built real-time multiplayer gameplay with Socket.io and integrated the Google Gemini API with structured validation and fallback handling.
+- **How I work:** Completed the 16-week Fullstack JavaScript Developer program at Hacktiv8 Indonesia, collaborating in small teams with Agile/Scrum, pair programming, code reviews, and automated testing.
+- **Before software engineering:** Earned a Bachelor of International Relations (3.79 GPA) from UPN Veteran Jakarta, supported 400+ seller accounts at Shopee Indonesia, and worked in procurement at Panca Nekasa.
+- **Currently looking for:** Junior Full-stack Developer or Backend Developer roles where I can keep learning and ship dependable software.
 
 ## Tech Stack
 
