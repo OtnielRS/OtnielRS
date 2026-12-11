@@ -26,27 +26,14 @@ I'm a junior full-stack developer based in Jakarta who enjoys building web and m
 
 ## Tech Stack
 
-**Languages**
-
-![JavaScript](https://raster.shields.io/badge/JavaScript-F7DF1E.png?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://raster.shields.io/badge/TypeScript-3178C6.png?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://raster.shields.io/badge/HTML5-E34F26.png?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://raster.shields.io/badge/CSS3-1572B6.png?style=for-the-badge&logo=css3&logoColor=white)
-
-**Frontend & mobile**
-
-![React](https://raster.shields.io/badge/React-20232A.png?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://raster.shields.io/badge/Next.js-000000.png?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React Native](https://raster.shields.io/badge/React_Native-20232A.png?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://raster.shields.io/badge/Expo-000020.png?style=for-the-badge&logo=expo&logoColor=white) ![Redux](https://raster.shields.io/badge/Redux-764ABC.png?style=for-the-badge&logo=redux&logoColor=white) ![Tailwind CSS](https://raster.shields.io/badge/Tailwind_CSS-06B6D4.png?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Backend & APIs**
-
-![Node.js](https://raster.shields.io/badge/Node.js-339933.png?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://raster.shields.io/badge/Express-000000.png?style=for-the-badge&logo=express&logoColor=white) ![GraphQL](https://raster.shields.io/badge/GraphQL-E10098.png?style=for-the-badge&logo=graphql&logoColor=white) ![Socket.IO](https://raster.shields.io/badge/Socket.IO-010101.png?style=for-the-badge&logo=socketdotio&logoColor=white) ![Apollo](https://raster.shields.io/badge/Apollo_GraphQL-311C87.png?style=for-the-badge&logo=apollographql&logoColor=white) ![Zod](https://raster.shields.io/badge/Zod-3E67B1.png?style=for-the-badge&logo=zod&logoColor=white)
-
-**Data & testing**
-
-![PostgreSQL](https://raster.shields.io/badge/PostgreSQL-4169E1.png?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://raster.shields.io/badge/MongoDB-47A248.png?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://raster.shields.io/badge/Supabase-3FCF8E.png?style=for-the-badge&logo=supabase&logoColor=white) ![Jest](https://raster.shields.io/badge/Jest-C21325.png?style=for-the-badge&logo=jest&logoColor=white) ![Vitest](https://raster.shields.io/badge/Vitest-6E9F18.png?style=for-the-badge&logo=vitest&logoColor=white) ![Postman](https://raster.shields.io/badge/Postman-FF6C37.png?style=for-the-badge&logo=postman&logoColor=white)
-
-**Tools & AI**
-
-![Google Gemini](https://raster.shields.io/badge/Google_Gemini-8E75B2.png?style=for-the-badge&logo=googlegemini&logoColor=white) ![Git](https://raster.shields.io/badge/Git-F05032.png?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://raster.shields.io/badge/GitHub-181717.png?style=for-the-badge&logo=github&logoColor=white) ![Vite](https://raster.shields.io/badge/Vite-646CFF.png?style=for-the-badge&logo=vite&logoColor=white) ![Vercel](https://raster.shields.io/badge/Vercel-000000.png?style=for-the-badge&logo=vercel&logoColor=white)
-
-Also used: JWT authentication, bcrypt, Sequelize, Supertest, and Apollo Client.
+| | |
+| --- | --- |
+| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Apollo Client](https://img.shields.io/badge/Apollo_Client-311C87?style=flat-square&logo=apollographql&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) ![Apollo Server](https://img.shields.io/badge/Apollo_Server-311C87?style=flat-square&logo=apollographql&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
+| **Testing & AI** | ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Supertest](https://img.shields.io/badge/Supertest-333333?style=flat-square) |
+| **Deploy & Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
 
 ## Featured Projects
 
